@@ -1,0 +1,11 @@
+*.pyc
+*.egg-info
+*.swp
+PKG-INFO
+/dist
+/build
+.hypothesis
+.cache
+.claude
+.eggs
+wiki_*.txt
